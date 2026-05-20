@@ -1,0 +1,8 @@
+{
+  "name": "code-defender",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "mkdir -p ../../docs/code-defender && cp -r raw/* ../../docs/code-defender/"
+  }
+}
